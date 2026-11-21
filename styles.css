@@ -467,3 +467,7 @@ input:where([type='button'], [type='reset'], [type='submit']),
 @media(max-width:760px){.featured-studies,.practice-grid.value-columns{grid-template-columns:1fr}.hero-identity .personal-portrait{width:76px;height:76px}.hero-copy .hero-actions{gap:.7rem}.site-header .brand{font-size:.82rem}.hero h1.full-name{font-size:clamp(2.5rem,10vw,3.4rem)}.practice-grid.value-columns>div{min-width:0}.contact-links{min-width:0}}
 .featured-studies small {font-size:.73rem;color:#d9e4d7}
 .study-author {font-size:.83rem}
+
+
+/* SHG dashboard */
+.dashboard-callout{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding:1.25rem;margin:0 0 1.5rem;border:1px solid #cbdad6;border-radius:12px;background:#f1f7f5}.dashboard-callout h3{margin:0 0 .4rem}.dashboard-callout p,.interactive-dashboard>p{margin:0;font-size:1rem;line-height:1.6}.dashboard-callout .button{flex-shrink:0}.interactive-dashboard{margin-top:1.75rem}.interactive-dashboard>p{margin:.75rem 0}.interactive-dashboard iframe{width:100%;height:760px;border:1px solid #cbdad6;border-radius:10px;background:#edf1f3}.dashboard-author{margin:1.5rem 0 0;font-size:.875rem;color:#435a55}@media(max-width:640px){.dashboard-callout{align-items:stretch;flex-direction:column}.interactive-dashboard iframe{height:680px}}

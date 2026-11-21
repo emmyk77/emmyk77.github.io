@@ -3,11 +3,91 @@ export type Project = {
  id:string;title:string;subtitle:string;skill:Skill;topic:string;description:string;tags:string[];image:string;imageAlt:string;
  status:string;period:string;question:string;approach:string[];findings:string[];limitation:string;source:string;
  repository?:string;resources:{label:string;url:string;type:string}[];metrics:{value:string;label:string}[];code?:string;
- recommendation?:string;trainingLabel?:string;tools?:string[];
+ recommendation?:string;trainingLabel?:string;tools?:string[];dashboardUrl?:string;
  contribution?:string;author?:string;researchTheme?:string;method?:string;dataType?:string;implication?:string;abstract?:string;folderUrl?:string;summaryText?:string;sourceTitle?:string;
 };
 export const skills:(Skill|"All work")[]=["All work","Excel","SQL","Research writing","Power BI"];
 export const projects:Project[] = [
+{
+  "id": "shg-booking-performance",
+  "title": "SHG Hotel Booking Performance",
+  "subtitle": "Splendor Hotel Groups · Microsoft Excel analysis",
+  "skill": "Excel",
+  "topic": "Hospitality",
+  "description": "I found that online travel agents supplied 62% of bookings but accounted for 82% of cancellation losses.",
+  "question": "How can SHG retain more booking revenue and reduce cancellations across its City and Resort hotels?",
+  "recommendation": "I recommend growing direct bookings, testing clearer cancellation terms, and following up earlier on bookings made more than six months ahead.",
+  "tags": [
+    "Microsoft Excel",
+    "Booking performance",
+    "Cancellation analysis"
+  ],
+  "image": "assets/shg-preview.png",
+  "imageAlt": "SHG analysis summary showing 119,390 bookings, a 37% cancellation rate, monthly booking trends and channel comparisons.",
+  "status": "Interactive dashboard & report available",
+  "period": "July 2015–August 2017 arrivals",
+  "contribution": "I used Microsoft Excel to analyse 119,390 hotel bookings, compare revenue and cancellation patterns, and develop practical recommendations. I present the findings here in an interactive HTML dashboard.",
+  "approach": [
+    "I examined booking volume, revenue, cancellations and lead times across the City and Resort hotels.",
+    "I compared distribution channels, customer types, deposit types and countries, and reviewed the effect of duplicate records.",
+    "I presented the results through KPI cards, monthly charts, segment tables and filters for exploring the findings."
+  ],
+  "findings": [
+    "I found a 37.0% cancellation rate across 119,390 bookings. Recorded revenue collected was ₦29.60 million, with ₦13.12 million in cancellation losses.",
+    "I found that online travel agents contributed 62.0% of bookings and 82.2% of lost revenue. Their cancellation rate was 43.2%, compared with 17.5% for direct bookings.",
+    "I observed 21.7% revenue growth for January–August 2017 compared with the same months of 2016, alongside a rise in cancellations from 34.7% to 38.7%.",
+    "I found cancellation rates of roughly 55%–68% for bookings made more than 180 days ahead, compared with 9.6% for bookings made within a week."
+  ],
+  "limitation": "Headline figures include 35,284 duplicate-pattern rows; excluding them reduces cancellations to about 28.2%. Naira is a reporting assumption: the source currency is unspecified and no conversion was applied. The records do not provide costs, commissions, satisfaction scores or available-room inventory.",
+  "source": "The updated SHG project report, supporting CSV tables and supplied HTML dashboard. Microsoft Excel is the primary analysis tool; HTML, JavaScript and Chart.js power the browser dashboard. Python scripts in the repository provide supplementary reproducibility and modelling. The dashboard uses rounded aggregates.",
+  "repository": "https://github.com/emmyk77/Splendour-Hotel-Group",
+  "dashboardUrl": "shg-dashboard.html",
+  "resources": [
+    {
+      "label": "Open interactive booking dashboard",
+      "url": "shg-dashboard.html",
+      "type": "Dashboard"
+    },
+    {
+      "label": "Read my project overview",
+      "url": "https://github.com/emmyk77/Splendour-Hotel-Group#readme",
+      "type": "Overview"
+    },
+    {
+      "label": "Full analysis report",
+      "url": "https://github.com/emmyk77/Splendour-Hotel-Group/blob/main/reports/SHG_Analysis_Report.md",
+      "type": "Report"
+    },
+    {
+      "label": "Supporting result tables",
+      "url": "https://github.com/emmyk77/Splendour-Hotel-Group/tree/main/outputs/tables",
+      "type": "CSV"
+    },
+    {
+      "label": "Methodology and definitions",
+      "url": "https://github.com/emmyk77/Splendour-Hotel-Group/blob/main/documentation/methodology.md",
+      "type": "Notes"
+    }
+  ],
+  "metrics": [
+    {
+      "value": "119,390",
+      "label": "hotel bookings"
+    },
+    {
+      "value": "37.0%",
+      "label": "cancellation rate"
+    },
+    {
+      "value": "₦29.60M",
+      "label": "recorded revenue collected"
+    }
+  ],
+  "tools": [
+    "Microsoft Excel",
+    "HTML dashboard"
+  ]
+},
   {
     "id": "cart-abandonment",
     "title": "E-commerce Cart Abandonment",
@@ -1127,3 +1207,4 @@ export const projects:Project[] = [
     "sourceTitle": "Effect of Public Debt Accumulation on Economic Growth in Nigeria"
   }
 ];
+

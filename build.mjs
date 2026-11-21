@@ -18,7 +18,7 @@ try {
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Emmanuel Kebodi Friday | Data Analyst and Quantitative Researcher</title>
-<meta name="description" content="Explore four Excel, SQL and Power BI case studies and fourteen academic research studies by topic. View Emmanuel Kebodi Friday’s CV, methods and project sources.">
+<meta name="description" content="Explore five Excel, SQL and Power BI case studies and fourteen academic research studies by topic. View Emmanuel Kebodi Friday’s CV, methods and project sources.">
 <meta name="author" content="Emmanuel Kebodi Friday"><meta property="og:title" content="Emmanuel Kebodi Friday | Data Analyst and Quantitative Researcher"><meta property="og:description" content="Explore Emmanuel Kebodi Friday’s analytics projects and independent academic research reports.">
 <meta name="theme-color" content="#172b2b"><link rel="icon" href="assets/brand.svg"><link rel="stylesheet" href="styles.css">
 <script defer src="assets/portfolio.js"></script></head><body><div id="portfolio">${markup}</div>
@@ -32,3 +32,4 @@ try {
 } finally {
   await rm(temp, {recursive:true, force:true});
 }
+
